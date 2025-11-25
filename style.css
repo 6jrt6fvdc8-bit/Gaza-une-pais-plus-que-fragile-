@@ -1,0 +1,44 @@
+h1 {
+	color: red;
+	front-size: 40px;
+}
+
+h2 {
+	color: black; 
+	Front_size: 30px
+	
+}
+	
+body {
+	font-family: "Montserrat", sans-serif; 	color: black;
+	font-size: 20px; 
+	 
+}
+div {
+	width: 700px;
+	margin: auto;
+}
+img {
+	width: 100%;
+}
+
+#cadre {
+	border: 5px solid #780000; 
+	padding: 30px; 
+	border-radius : 15px; 
+}
+
+.container {
+	diplay: flex:;
+	align-items: center; 
+}
+#gaza{
+	height: 250px;
+	width: 340px; 
+	}
+#pays{
+	height: 250px;
+	width: 340px; 
+	}
+	
+	
